@@ -1,7 +1,9 @@
+
 # PROBLEMS
 I always forget to drink water. 
 So I make a Pixie in order to hydrate myself. 
 
+<img width="1024" height="1024" alt="e4431d212565c4b1b3394a4fbe08947329b783bbb7d25d0c8d818d0cb8356298" src="https://github.com/user-attachments/assets/afa87b39-e1fa-44e8-ba2a-df1abcd3258e" />
 
 **HOW IT WORKS**
 It has LED a TFT touch screen and a strap. So you strap it around the water bottle and a weight sensor will be kept at the bottom of the water bottle, the cap. It will send signals and that all is a bit complex. So I'm not gonna explain it in my readme. 
